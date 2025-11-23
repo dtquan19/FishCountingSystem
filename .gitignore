@@ -1,0 +1,76 @@
+# === General ===
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+node_modules/
+
+# === Python (Fish_Counting-feat-51-52) ===
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual envs and env files
+venv/
+.env
+.venv/
+.envrc
+.python-version
+
+# Packaging / build
+build/
+dist/
+.eggs/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+*.whl
+
+# PyInstaller / executables
+*.spec
+dist/
+build/
+
+# IDE / OS
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# === Qt / C++ (FishCounting) ===
+# Qt Creator and build artifacts
+build/
+*/build/
+*.pro.user
+*.pro.user.*
+.qtc_clangd/
+*.pro.user.* 
+*.user
+*.user.*
+*.qmake.stash
+
+# Generated files (from moc/uic)
+moc_*.cpp
+ui_*.h
+
+# Makefiles and object files
+Makefile*
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.lib
+*.a
+
+# Debug / release folders
+debug/
+release/
+
+# Qt Creator project user files
+.qtcreator/
+
+# === Optional: keep local secrets out ===
+*.key
+*.pem
+*.crt
